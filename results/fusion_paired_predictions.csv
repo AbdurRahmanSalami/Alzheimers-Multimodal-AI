@@ -1,0 +1,117 @@
+y_true,mri_path,speech_path,p_mri_alz,p_speech_alz,p_fused,y_pred
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem135.jpg,data\speech\Healthy\adrso008.wav,0.8950374126434326,0.215,0.38500935316085816,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1046.jpg,data\speech\Healthy\adrso298.wav,0.8950374126434326,0.08,0.28375935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_29 (7).jpg,data\speech\Healthy\adrso153.wav,0.8950374126434326,0.105,0.30250935316085814,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_29 (23).jpg,data\speech\Healthy\adrso002.wav,0.8950374126434326,0.145,0.33250935316085817,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2080.jpg,data\speech\Healthy\adrso168.wav,0.8950374126434326,0.065,0.27250935316085817,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem876.jpg,data\speech\Healthy\adrso316.wav,0.8950374126434326,0.06,0.26875935316085814,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem358.jpg,data\speech\Healthy\adrso017.wav,0.8950374126434326,0.07,0.27625935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_31 (26).jpg,data\speech\Healthy\adrso178.wav,0.8950374126434326,0.13,0.3212593531608582,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1279.jpg,data\speech\Healthy\adrso019.wav,0.8950374126434326,0.17,0.35125935316085816,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1561.jpg,data\speech\Healthy\adrso280.wav,0.8950374126434326,0.12,0.3137593531608581,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1335.jpg,data\speech\Healthy\adrso302.wav,0.8950374126434326,0.075,0.2800093531608582,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2390.jpg,data\speech\Healthy\adrso172.wav,0.8950374126434326,0.085,0.2875093531608581,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2133.jpg,data\speech\Healthy\adrso016.wav,0.8950374126434326,0.195,0.37000935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem94.jpg,data\speech\Healthy\adrso264.wav,0.8950374126434326,0.16,0.34375935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1452.jpg,data\speech\Healthy\adrso010.wav,0.8950374126434326,0.19,0.36625935316085817,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_27 (91).jpg,data\speech\Healthy\adrso160.wav,0.8950374126434326,0.225,0.39250935316085817,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_27 (27).jpg,data\speech\Healthy\adrso283.wav,0.8950374126434326,0.12,0.3137593531608581,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2019.jpg,data\speech\Healthy\adrso270.wav,0.8950374126434326,0.13,0.3212593531608582,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1074.jpg,data\speech\Healthy\adrso177.wav,0.8950374126434326,0.09,0.29125935316085816,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2443.jpg,data\speech\Healthy\adrso257.wav,0.8950374126434326,0.045,0.25750935316085816,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem768.jpg,data\speech\Healthy\adrso312.wav,0.8950374126434326,0.115,0.31000935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1289.jpg,data\speech\Healthy\adrso148.wav,0.8950374126434326,0.12,0.3137593531608581,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem894.jpg,data\speech\Healthy\adrso180.wav,0.8950374126434326,0.09,0.29125935316085816,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1090.jpg,data\speech\Healthy\adrso263.wav,0.8950374126434326,0.04,0.2537593531608582,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_27 (25).jpg,data\speech\Healthy\adrso291.wav,0.8950374126434326,0.12,0.3137593531608581,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2459.jpg,data\speech\Healthy\adrso014.wav,0.8950374126434326,0.095,0.2950093531608582,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2117.jpg,data\speech\Healthy\adrso281.wav,0.8950374126434326,0.075,0.2800093531608582,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem733.jpg,data\speech\Healthy\adrso261.wav,0.8950374126434326,0.065,0.27250935316085817,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1008.jpg,data\speech\Healthy\adrso170.wav,0.8950374126434326,0.1,0.29875935316085817,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1661.jpg,data\speech\Healthy\adrso266.wav,0.8950374126434326,0.09,0.29125935316085816,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_27 (98).jpg,data\speech\Healthy\adrso268.wav,0.8950374126434326,0.14,0.32875935316085814,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_32 (33).jpg,data\speech\Healthy\adrso154.wav,0.8950374126434326,0.05,0.26125935316085813,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2162.jpg,data\speech\Healthy\adrso286.wav,0.8950374126434326,0.095,0.2950093531608582,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem84.jpg,data\speech\Healthy\adrso164.wav,0.8950374126434326,0.125,0.31750935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1162.jpg,data\speech\Healthy\adrso259.wav,0.8950374126434326,0.05,0.26125935316085813,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2367.jpg,data\speech\Healthy\adrso021.wav,0.8950374126434326,0.145,0.33250935316085817,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem0.jpg,data\speech\Healthy\adrso276.wav,0.8950374126434326,0.145,0.33250935316085817,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1511.jpg,data\speech\Healthy\adrso007.wav,0.8950374126434326,0.235,0.40000935316085817,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem110.jpg,data\speech\Healthy\adrso152.wav,0.8950374126434326,0.045,0.25750935316085816,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_29 (79).jpg,data\speech\Healthy\adrso186.wav,0.8950374126434326,0.21,0.3812593531608581,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1535.jpg,data\speech\Healthy\adrso015.wav,0.8950374126434326,0.21,0.3812593531608581,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1643.jpg,data\speech\Healthy\adrso285.wav,0.8950374126434326,0.035,0.25000935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem831.jpg,data\speech\Healthy\adrso012.wav,0.8950374126434326,0.11,0.30625935316085817,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_27 (16).jpg,data\speech\Healthy\adrso182.wav,0.8950374126434326,0.125,0.31750935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem835.jpg,data\speech\Healthy\adrso308.wav,0.8950374126434326,0.07,0.27625935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_27 (3).jpg,data\speech\Healthy\adrso278.wav,0.8950374126434326,0.095,0.2950093531608582,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1422.jpg,data\speech\Healthy\adrso265.wav,0.8950374126434326,0.18,0.35875935316085816,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_28 (57).jpg,data\speech\Healthy\adrso315.wav,0.8950374126434326,0.065,0.27250935316085817,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1341.jpg,data\speech\Healthy\adrso023.wav,0.8950374126434326,0.15,0.33625935316085814,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2538.jpg,data\speech\Healthy\adrso167.wav,0.8950374126434326,0.095,0.2950093531608582,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem527.jpg,data\speech\Healthy\adrso260.wav,0.8950374126434326,0.24,0.40375935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2517.jpg,data\speech\Healthy\adrso165.wav,0.8950374126434326,0.15,0.33625935316085814,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1841.jpg,data\speech\Healthy\adrso267.wav,0.8950374126434326,0.095,0.2950093531608582,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1122.jpg,data\speech\Healthy\adrso162.wav,0.8950374126434326,0.06,0.26875935316085814,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem607.jpg,data\speech\Healthy\adrso296.wav,0.8950374126434326,0.105,0.30250935316085814,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem707.jpg,data\speech\Healthy\adrso307.wav,0.8950374126434326,0.035,0.25000935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem104.jpg,data\speech\Healthy\adrso018.wav,0.8950374126434326,0.04,0.2537593531608582,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1432.jpg,data\speech\Healthy\adrso173.wav,0.8950374126434326,0.155,0.3400093531608581,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1161.jpg,data\speech\Healthy\adrso310.wav,0.8950374126434326,0.365,0.49750935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem150.jpg,data\speech\Healthy\adrso299.wav,0.8950374126434326,0.285,0.43750935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_32 (55).jpg,data\speech\Healthy\adrso183.wav,0.8950374126434326,0.105,0.30250935316085814,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_27 (97).jpg,data\speech\Healthy\adrso169.wav,0.8950374126434326,0.21,0.3812593531608581,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem778.jpg,data\speech\Healthy\adrso262.wav,0.8950374126434326,0.29,0.4412593531608581,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2258.jpg,data\speech\Healthy\adrso309.wav,0.8950374126434326,0.355,0.49000935316085814,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem180.jpg,data\speech\Healthy\adrso003.wav,0.8950374126434326,0.8,0.8237593531608582,1
+0,data\mri\processed_3class\test\CN\org_NonDemented_27 (80).jpg,data\speech\Healthy\adrso274.wav,0.8950374126434326,0.205,0.37750935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1537.jpg,data\speech\Healthy\adrso159.wav,0.8950374126434326,0.21,0.3812593531608581,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem2219.jpg,data\speech\Healthy\adrso005.wav,0.8950374126434326,0.15,0.33625935316085814,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1756.jpg,data\speech\Healthy\adrso161.wav,0.8950374126434326,0.295,0.44500935316085816,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1609.jpg,data\speech\Healthy\adrso158.wav,0.8950374126434326,0.275,0.4300093531608582,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem423.jpg,data\speech\Healthy\adrso289.wav,0.8950374126434326,0.285,0.43750935316085815,0
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem1351.jpg,data\speech\Healthy\adrso022.wav,0.8950374126434326,0.8,0.8237593531608582,1
+0,data\mri\processed_3class\test\CN\org_NonDemented_nonDem901.jpg,data\speech\Healthy\adrso273.wav,0.8950374126434326,0.415,0.5350093531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_28 (12).jpg,data\speech\Alzheimer\adrso245.wav,0.8950374126434326,0.87,0.8762593531608581,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_mildDem583.jpg,data\speech\Alzheimer\adrso206.wav,0.8950374126434326,0.61,0.6812593531608582,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_mildDem255.jpg,data\speech\Alzheimer\adrso209.wav,0.8950374126434326,0.57,0.6512593531608581,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_mildDem178.jpg,data\speech\Alzheimer\adrso244.wav,0.8950374126434326,0.8,0.8237593531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem1375.jpg,data\speech\Alzheimer\adrso233.wav,0.8950374126434326,0.85,0.8612593531608581,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem893.jpg,data\speech\Alzheimer\adrso247.wav,0.8950374126434326,0.89,0.8912593531608581,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem347.jpg,data\speech\Alzheimer\adrso059.wav,0.8950374126434326,0.74,0.7787593531608581,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_mildDem377.jpg,data\speech\Alzheimer\adrso106.wav,0.8950374126434326,0.88,0.8837593531608582,1
+1,data\mri\processed_3class\test\AD\org_ModerateDemented_moderateDem50.jpg,data\speech\Alzheimer\adrso074.wav,0.8950374126434326,0.775,0.8050093531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_31 (14).jpg,data\speech\Alzheimer\adrso055.wav,0.8950374126434326,0.95,0.9362593531608581,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_27 (55).jpg,data\speech\Alzheimer\adrso070.wav,0.8950374126434326,0.83,0.8462593531608581,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem1687.jpg,data\speech\Alzheimer\adrso215.wav,0.8950374126434326,0.9,0.8987593531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem1433.jpg,data\speech\Alzheimer\adrso224.wav,0.8950374126434326,0.8,0.8237593531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem942.jpg,data\speech\Alzheimer\adrso142.wav,0.8950374126434326,0.895,0.8950093531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_29 (33).jpg,data\speech\Alzheimer\adrso138.wav,0.8950374126434326,0.43,0.5462593531608582,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_31 (27).jpg,data\speech\Alzheimer\adrso109.wav,0.8950374126434326,0.745,0.7825093531608581,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_29 (12).jpg,data\speech\Alzheimer\adrso248.wav,0.8950374126434326,0.79,0.8162593531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem1315.jpg,data\speech\Alzheimer\adrso125.wav,0.8950374126434326,0.735,0.7750093531608582,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_mildDem615.jpg,data\speech\Alzheimer\adrso075.wav,0.8950374126434326,0.895,0.8950093531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem1744.jpg,data\speech\Alzheimer\adrso126.wav,0.8950374126434326,0.79,0.8162593531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem790.jpg,data\speech\Alzheimer\adrso223.wav,0.8950374126434326,0.73,0.7712593531608581,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_26 (54).jpg,data\speech\Alzheimer\adrso211.wav,0.8950374126434326,0.765,0.7975093531608581,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem898.jpg,data\speech\Alzheimer\adrso031.wav,0.8950374126434326,0.48,0.5837593531608581,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_mildDem628.jpg,data\speech\Alzheimer\adrso222.wav,0.8950374126434326,0.88,0.8837593531608582,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_28 (9).jpg,data\speech\Alzheimer\adrso250.wav,0.8950374126434326,0.66,0.7187593531608581,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem1756.jpg,data\speech\Alzheimer\adrso060.wav,0.8950374126434326,0.86,0.8687593531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem1415.jpg,data\speech\Alzheimer\adrso098.wav,0.8950374126434326,0.675,0.7300093531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem75.jpg,data\speech\Alzheimer\adrso229.wav,0.8950374126434326,0.88,0.8837593531608582,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_mildDem541.jpg,data\speech\Alzheimer\adrso035.wav,0.8950374126434326,0.795,0.8200093531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_32 (63).jpg,data\speech\Alzheimer\adrso253.wav,0.8950374126434326,0.875,0.8800093531608582,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_32 (12).jpg,data\speech\Alzheimer\adrso189.wav,0.8950374126434326,0.915,0.9100093531608582,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_mildDem47.jpg,data\speech\Alzheimer\adrso047.wav,0.8950374126434326,0.78,0.8087593531608581,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem1472.jpg,data\speech\Alzheimer\adrso232.wav,0.8950374126434326,0.815,0.8350093531608581,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem865.jpg,data\speech\Alzheimer\adrso205.wav,0.8950374126434326,0.5,0.5987593531608582,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_mildDem692.jpg,data\speech\Alzheimer\adrso237.wav,0.8950374126434326,0.855,0.8650093531608581,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem1661.jpg,data\speech\Alzheimer\adrso092.wav,0.8950374126434326,0.835,0.8500093531608581,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_mildDem525.jpg,data\speech\Alzheimer\adrso200.wav,0.8950374126434326,0.67,0.7262593531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_30 (21).jpg,data\speech\Alzheimer\adrso141.wav,0.8950374126434326,0.85,0.8612593531608581,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_mildDem637.jpg,data\speech\Alzheimer\adrso144.wav,0.8950374126434326,0.675,0.7300093531608582,1
+1,data\mri\processed_3class\test\AD\org_MildDemented_mildDem263.jpg,data\speech\Alzheimer\adrso072.wav,0.8950374126434326,0.875,0.8800093531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_30 (5).jpg,data\speech\Alzheimer\adrso116.wav,0.8950374126434326,0.465,0.5725093531608582,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_32 (42).jpg,data\speech\Alzheimer\adrso216.wav,0.8950374126434326,0.435,0.5500093531608581,1
+1,data\mri\processed_3class\test\MCI\org_VeryMildDemented_verymildDem855.jpg,data\speech\Alzheimer\adrso246.wav,0.8950374126434326,0.705,0.7525093531608581,1
